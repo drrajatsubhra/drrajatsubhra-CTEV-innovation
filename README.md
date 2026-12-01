@@ -2,7 +2,7 @@ Innovative Home-Based Management of Flexible Congenital Talipes Equino-Varus (CT
 
 Author: Dr. Rajatsubhra Mukhopadhyay
 Affiliation: Child Health Care Arambag (CHCA), West Bengal, India
-ORCID: 0000-0002-3744-5336
+ORCID: 0000-0001-5658-8016
 DOIs:
 
 Zenodo: 10.5281/zenodo.16936726
